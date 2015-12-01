@@ -6,11 +6,11 @@ LightSteelBlue allows students to create profiles. These profiles let students e
 LightSteelBlue provides a neatly organized and simple list of textbooks to choose from.  
 
 ##Buy Offers  
-![buyoffers](https://raw.githubusercontent.com/textbookmania/LightSteelBlue/master/doc/lightsteelblue-buyofferslist.PNG)  
+![buyoffers](https://raw.githubusercontent.com/textbookmania/LightSteelBlue/master/doc/lightsteelblue-buyofferlist.PNG)  
 LightSteelBlue provides a simple interface for creating buy offers. It also allows users to see all available buy offers.  
 
 ##Sell Offers  
-![selloffers](https://raw.githubusercontent.com/textbookmania/LightSteelBlue/master/doc/lightsteelblue-sellofferslist.PNG)  
+![selloffers](https://raw.githubusercontent.com/textbookmania/LightSteelBlue/master/doc/lightsteelblue-sellofferlist.PNG)  
 LightSteelBlue provides a simple interface for creating sell offers. It also allows users to see all available sell offers.  
 
 ##Matching
