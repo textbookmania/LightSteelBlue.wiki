@@ -23,17 +23,17 @@ Seeds initialize the database collections.
 ####Textbooks
 There are 20 ICS textbooks currently available in the seeds.  
 
-####Features  
-##CAS Authentication  
+##Features  
+####CAS Authentication  
 This allows a secure experience for students. It is linked to their University of Hawaii accounts, and requires administrators to add them. This also allows for students to keep profiles to store their offers.  
 
-##Textbooks  
+####Textbooks  
 The textbooks can be accessed from the navigation bar. It will take users to the textbook list page shown below:  
 ![textbooklist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-textbooklist.PNG)  
 
 Users will not have access to Delete and Edit. Only View Offers is available. View Offers will bring users to a page specific to a textbook. It will have all the textbook information as well as the sell and buy offers.  
 
-##Buy Offers  
+####Buy Offers  
 The Buy Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Buy Offer or view all the Buy Offers.  
 
 Below shows the form for adding a Buy Offer:  
@@ -42,7 +42,7 @@ Below shows the form for adding a Buy Offer:
 Below shows the Buy Offers list:  
 ![buyofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-buyofferlist.PNG)  
 
-##Sell Offers  
+####Sell Offers  
 The Sell Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Sell Offer or view all the Sell Offers.  
 
 Below shows the form for adding a Sell Offer:  
@@ -51,5 +51,5 @@ Below shows the form for adding a Sell Offer:
 Below shows the Sell Offers list:  
 ![sellofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-sellofferlist.PNG)  
 
-##Matching  
+####Matching  
 Matching allows Sell and Buy Offers to be matched by best-fit. It will also show all the available matches for a specific book.  
