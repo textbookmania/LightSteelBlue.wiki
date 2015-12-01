@@ -6,7 +6,7 @@ LightSteelBlue currently runs a list of Information and Computer Science textboo
 
 ###Deploying
 
-Please refer to 
+Please refer to the [Installation and Deployment](https://github.com/textbookmania/LightSteelBlue/wiki/Installation-and-Deployment) section for more information.
 ##Seeds
 ###Textbooks
 ###Features
