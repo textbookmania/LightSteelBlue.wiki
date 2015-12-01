@@ -31,7 +31,9 @@ This can be found in "LightSteelBlue/app/lib/router".
 Meteor uses collections for storing persistent data. LightSteelBlue creates collections for Textbooks, Buy Offers, Sell Offers, and Users. Each has a defined Schema with properties and methods.  
 
 Collections can be found in "LightSteelBlue/app/lib/collections". These collections can be called from templates.  
+
 Templates can be found in "LightSteelBlue/app/client/templates". These render the data processed from collections.  
+
 Collections can also be initialized by seeding them.  
 Seeds can be found in "LightSteelBlue/app/server/seeds".  
 
