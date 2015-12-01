@@ -1,4 +1,3 @@
-#Installation and Deployment
 ##Installation
 ##Local Deployment
 
