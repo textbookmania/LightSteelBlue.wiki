@@ -52,3 +52,4 @@ Below shows the Sell Offers list:
 ![sellofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-sellofferlist.PNG)  
 
 ##Matching  
+Matching allows Sell and Buy Offers to be matched by best-fit. It will also show all the available matches for a specific book.  
