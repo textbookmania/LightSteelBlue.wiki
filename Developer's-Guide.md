@@ -11,7 +11,7 @@
 ##Seeds
 ###Textbooks
 ###Features
-##CAS Authentification
+##CAS Authentication
 ##Textbooks
 ##Buy Offers
 ##Sell Offers
