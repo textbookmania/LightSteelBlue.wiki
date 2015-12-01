@@ -28,9 +28,20 @@ Meteor uses collections for storing persistent data. LightSteelBlue creates coll
 Collections can be found in "LightSteelBlue/app/lib/collections".  
 
 ###Textbooks  
-Textbooks contain the properties:  
+Textbooks contain:
+Properties:  
 * class
-* 
+..The ICS class the book is used for.
+* title
+* author
+* isbn10
+* isbn13
+* edition
+* publisher
+* coverimage
+Methods:
+* addTextbook
+* editTextbook
 
 ###Buy Offers
 
