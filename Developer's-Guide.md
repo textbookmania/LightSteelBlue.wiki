@@ -1,5 +1,5 @@
 ##Getting Started
-###Applications
+####Applications
 LightSteelBlue has Information and Computer Science textbooks for the University of Hawaii seeded. However, this can easily be adapted for other media. Developers can either add to LightSteelBlue or apply for another project.  
 
 ###Source Code
@@ -10,7 +10,7 @@ To fork LightSteelBlue use:
 git clone https://github.com/textbookmania/LightSteelBlue/
 ```
 
-###Debugging Locally  
+####Debugging Locally  
 Once the repository has been forked, a developer can immediately check how the website responds. A developer should run LightSteelBlue locally. This will allow on-the-fly changes.  
 
 To run LightSteelBlue locally use:  
