@@ -31,7 +31,7 @@ Collections can be found in "LightSteelBlue/app/lib/collections".
 Textbooks contain:
 Properties:  
 * class  
-..The ICS class the book is used for.
+  The ICS class the book is used for.
 * title
 * author
 * isbn10
