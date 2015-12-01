@@ -29,9 +29,26 @@ This allows a secure experience for students. It is linked to their University o
 
 ##Textbooks  
 The textbooks can be accessed from the navigation bar. It will take users to the textbook list page shown below:  
+![textbooklist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-textbooklist.PNG)  
 
+Users will not have access to Delete and Edit. Only View Offers is available. View Offers will bring users to a page specific to a textbook. It will have all the textbook information as well as the sell and buy offers.  
 
 ##Buy Offers  
+The Buy Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Buy Offer or view all the Buy Offers.  
+
+Below shows the form for adding a Buy Offer:  
+![buyoffer](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-buyoffer.PNG)  
+
+Below shows the Buy Offers list:  
+![buyofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-buyofferlist.PNG)  
 
 ##Sell Offers  
+The Sell Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Sell Offer or view all the Sell Offers.  
+
+Below shows the form for adding a Sell Offer:  
+![selloffer](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-selloffer.PNG)  
+
+Below shows the Sell Offers list:  
+![sellofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-sellofferlist.PNG)  
+
 ##Matching  
