@@ -79,10 +79,3 @@ Developers wanting to implement their own collections first need to create the S
 
 ##Seeds
 Seeds allow collections to be initialized before the website is deployed. This is good for creating default data within the database.  
-
-##Features
-###CAS Authentication
-###Textbooks
-###Buy Offers
-###Sell Offers
-###Matching
