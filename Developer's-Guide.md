@@ -20,7 +20,7 @@ meteor --settings ../config/settings.development.json
 
 Please refer to the [Installation and Deployment](https://github.com/textbookmania/LightSteelBlue/wiki/Installation-and-Deployment) section for more information.
 
-###Meteor
+####Meteor
 LightSteelBlue utilizes the [meteor-example-uh-cas template](http://ics-software-engineering.github.io/meteor-example-uh-cas/). Therefore developers must familiarize themselves with [Meteor](https://www.meteor.com/). Developers may want to go through the [tutorial](https://www.meteor.com/tutorials/blaze/creating-an-app) before attempting to change LightSteelBlue. Also a basic working knowledge of HTML, CSS, and JavaScript is required.  
 
 ##Router
@@ -35,7 +35,7 @@ Templates can be found in "LightSteelBlue/app/client/templates". These render th
 Collections can also be initialized by seeding them.  
 Seeds can be found in "LightSteelBlue/app/server/seeds".  
 
-###Textbooks    
+####Textbooks    
 Textbooks contain:  
 Properties:    
 * class    
@@ -50,7 +50,7 @@ Methods:
 * addTextbook  
 * editTextbook  
 
-###Buy Offers  
+####Buy Offers  
 Buy Offers contain:  
 Properties:  
 * book  
@@ -62,7 +62,7 @@ Methods:
 * editBuyOffer  
 * deleteBuyOffer  
 
-###Sell Offers
+####Sell Offers
 Sell Offers contain:  
 Properties:  
 * book  
@@ -74,7 +74,7 @@ Methods:
 * editSellOffer  
 * deleteSellOffer  
 
-###Developer Additions
+####Developer Additions
 Developers wanting to implement their own collections first need to create the Schema for the collection. Next, the methods should be added. From here, the developer can use his/her collection within the templates. It is also a good idea to create a separate template folder for holding all the templates directly affecting or utilizing the collection.  
 
 ##Seeds
