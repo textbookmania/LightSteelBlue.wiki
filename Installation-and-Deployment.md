@@ -1,4 +1,5 @@
 #Installation and Deployment
-##Local
+##Installation
+##Local Deployment
 
-##Global
+##Global Deployment
