@@ -29,6 +29,7 @@ This allows a secure experience for students. It is linked to their University o
 
 ####Students
 Students will be able to reach out and find other students using this website. This section allows others to see what offers are available from other students. It also allows users to find others by their user IDs. 
+Going to the Students section will show a list of student profiles. The user can either search through the list or use the find search bar to bring up a profile. Clicking on one of the students leads to his/her profile page. The profile page lists the students buy offers, sell offers, and messages. The messages are notifications for any offers that have been accepted. If this is the user's profile, then he/she will also be able to the edit his/her information. This information includes the first name, last name, and a profile image. There is also an option to show his/email on their profile for others to see. 
 
 ####Textbooks  
 The textbooks can be accessed from the navigation bar. It will take users to the textbook list page shown below:  
