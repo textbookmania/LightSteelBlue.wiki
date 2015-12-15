@@ -1,4 +1,4 @@
-###Student's Profile
+####Student's Profile
 LightSteelBlue allows students to create profiles. These profiles let students easily access their offers and matches. 
 
 ####Textbook List  
