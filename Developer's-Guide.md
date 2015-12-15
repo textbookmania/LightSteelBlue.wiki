@@ -52,6 +52,7 @@ Methods:
 * addTextbook  
 * editTextbook  
 * deleteTextbook  
+
 ####Buy Offers  
 Buy Offers contain:  
 Properties:  
