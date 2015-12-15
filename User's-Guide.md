@@ -40,20 +40,14 @@ This page displays the basic information for the textbooks. It is a list of the 
 ####Offers  
 Offers will bring up a page for both buy offers and sell offers. These are within a tabbed table.
 
-Below shows the form for adding a Buy Offer:  
-![buyoffer](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-buyoffer.PNG)  
-
 Below shows the Buy Offers list:  
 ![buyofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-buyofferlist.PNG)  
 
-####Sell Offers  
-The Sell Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Sell Offer or view all the Sell Offers.  
-
-Below shows the form for adding a Sell Offer:  
-![selloffer](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-selloffer.PNG)  
 
 Below shows the Sell Offers list:  
 ![sellofferlist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-sellofferlist.PNG)  
+
+Selecting the tab to list all the buy offers will show all the buy offers currently available, while the tab with sell offers will show all the sell offers available. From this page, users can also choose the buttons add buy or add sell to create buy or sell offers. These links will bring users to a form where he/she can fill out the information of the book. The information required is the book title, the offer, and the condition. Once submitted, the user should see his/her offer on the table.  
 
 ####Matching  
 Matching allows Sell and Buy Offers to be matched by best-fit. It will also show all the available matches for a specific book.  
