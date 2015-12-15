@@ -50,4 +50,4 @@ Below shows the Sell Offers list:
 Selecting the tab to list all the buy offers will show all the buy offers currently available, while the tab with sell offers will show all the sell offers available. From this page, users can also choose the buttons add buy or add sell to create buy or sell offers. These links will bring users to a form where he/she can fill out the information of the book. The information required is the book title, the offer, and the condition. Once submitted, the user should see his/her offer on the table.  
 
 ####Matching  
-Matching allows Sell and Buy Offers to be matched by best-fit. It will also show all the available matches for a specific book.  
+Matching allows Sell and Buy Offers to be matched by best-fit. It will also show all the available matches for a specific book. On this page, users will see a list of buy offers and sell offers. The offers are relative to counter-offers created for the current user. In the list of buy offers, the user will see all offers that match his/her current sell offers. In the list of sell offers, the user will see all offers that match his/her current buy offers.
