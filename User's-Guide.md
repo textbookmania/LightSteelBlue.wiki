@@ -27,6 +27,9 @@ There are 20 ICS textbooks currently available in the seeds.
 ####CAS Authentication  
 This allows a secure experience for students. It is linked to their University of Hawaii accounts, and requires administrators to add them. This also allows for students to keep profiles to store their offers.  
 
+####Students
+Students will be able to reach out and find other students using this website. This section allows others to see what offers are available from other students. It also allows users to find others by their user IDs. 
+
 ####Textbooks  
 The textbooks can be accessed from the navigation bar. It will take users to the textbook list page shown below:  
 ![textbooklist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-textbooklist.PNG)  
