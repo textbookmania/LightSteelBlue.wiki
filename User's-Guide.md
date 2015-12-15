@@ -37,8 +37,8 @@ The textbooks can be accessed from the navigation bar. It will take users to the
 
 This page displays the basic information for the textbooks. It is a list of the textbook image, title, author, and isbns. Clicking on the image of the textbook will reveal a pop-out box for the image of the textbook. This lets users see the book image at full screen. Clicking on the information area will lead users to more information about the textbook. This information not includes the edition and publisher of the textbook. The page also shows a list of all the buy offers and sell offers available for the book. Administrators will also be able to delete or edit the textbook from this page. 
 
-####Buy Offers  
-The Buy Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Buy Offer or view all the Buy Offers.  
+####Offers  
+Offers will bring up a page for both buy offers and sell offers. These are within a tabbed table.
 
 Below shows the form for adding a Buy Offer:  
 ![buyoffer](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-buyoffer.PNG)  
