@@ -35,7 +35,7 @@ Going to the Students section will show a list of student profiles. The user can
 The textbooks can be accessed from the navigation bar. It will take users to the textbook list page shown below:  
 ![textbooklist](https://github.com/textbookmania/LightSteelBlue/blob/master/doc/lightsteelblue-textbooklist.PNG)  
 
-Users will not have access to Delete and Edit. Only View Offers is available. View Offers will bring users to a page specific to a textbook. It will have all the textbook information as well as the sell and buy offers.  
+This page displays the basic information for the textbooks. It is a list of the textbook image, title, author, and isbns. Clicking on the image of the textbook will reveal a pop-out box for the image of the textbook. This lets users see the book image at full screen. Clicking on the information area will lead users to more information about the textbook. This information not includes the edition and publisher of the textbook. The page also shows a list of all the buy offers and sell offers available for the book. Administrators will also be able to delete or edit the textbook from this page. 
 
 ####Buy Offers  
 The Buy Offers can be accessed from the navigation bar. It is a dropdown list. Users can either add a Buy Offer or view all the Buy Offers.  
