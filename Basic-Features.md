@@ -3,7 +3,7 @@
 LightSteelBlue allows students to create profiles. These profiles let students easily access their offers, matches, and messages.
 
 ####Student List
-![student-list](https://raw.githubusercontent.com/textbookmania/LightSteelBlue/master/doc/lightsteelblue-userlist.png)
+![student-list](https://raw.githubusercontent.com/textbookmania/LightSteelBlue/master/doc/lighsteelblue-userlist.png)
 Search for other students and see at a glance how many offers they have available.
 
 ####Textbook List  
